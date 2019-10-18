@@ -1,0 +1,11 @@
+### Earth System Data Explorer
+
+This datasett contains A WHOLE LOT useful datasets crom CO2, clouds, radiation, temperature, winds, world population, precipitations, sea surface etc.
+
+[Eartg systen datasets](https://mynasadata.larc.nasa.gov/basic-page/data-collections-earth-system-data-explorer)
+
+### Nasa observatory maps
+
+This data set let us have geospatial data from satelites
+
+[Nasa maps dataset](https://earthobservatory.nasa.gov/global-maps)
