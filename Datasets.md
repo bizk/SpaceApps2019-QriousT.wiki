@@ -18,4 +18,4 @@ This data set let us have geospatial data from satelites
 
 ### Mapa con informacion global de distintos fenomenos
 
-[MAPX](www.mapx.org)
+[MAPX](https://www.mapx.org/)
