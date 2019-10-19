@@ -10,6 +10,9 @@ This data set let us have geospatial data from satelites
 
 [Nasa maps dataset](https://earthobservatory.nasa.gov/global-maps)
 
+### Evolucion de sequias/crecimiento del mar 1984 actualidad
+
+[earlywarning](https://global-surface-water.appspot.com/download)
 
 [Deslice de tierras](https://pmm.nasa.gov/applications/global-landslide-model)
 
