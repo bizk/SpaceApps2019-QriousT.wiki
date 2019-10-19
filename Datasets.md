@@ -12,3 +12,7 @@ This data set let us have geospatial data from satelites
 
 
 [Deslice de tierras](https://pmm.nasa.gov/applications/global-landslide-model)
+
+### Mapa con informacion global de distintos fenomenos
+
+[MAPX](www.mapx.org)
