@@ -9,3 +9,6 @@ This datasett contains A WHOLE LOT useful datasets crom CO2, clouds, radiation, 
 This data set let us have geospatial data from satelites
 
 [Nasa maps dataset](https://earthobservatory.nasa.gov/global-maps)
+
+
+[Deslice de tierras](https://pmm.nasa.gov/applications/global-landslide-model)
